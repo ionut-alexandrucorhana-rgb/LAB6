@@ -1,0 +1,14 @@
+{"level":"info","message":"Server started","port":3000,"timestamp":"2026-01-16T18:17:47.621Z"}
+{"level":"info","message":"Connected to the SQLite database","timestamp":"2026-01-16T18:17:47.628Z"}
+{"level":"info","message":"Users table is ready.","timestamp":"2026-01-16T18:17:47.646Z"}
+{"duration":"13ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:17:49.371Z","url":"/"}
+{"duration":"8ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:17:51.343Z","url":"/register"}
+{"duration":"2ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":404,"timestamp":"2026-01-16T18:17:51.371Z","url":"/form-validation.js"}
+{"body":{"confirmPassword":"test","displayName":"corhana","email":"corhana@outlook.com","firstName":"Ionuț-Alexandru","lastName":"Corhană","password":"test","username":"corhana","websiteUrl":"httos://corhana.com"},"file":"1768587482717.png","ip":"::1","level":"info","message":"Received registration data","method":"POST","timestamp":"2026-01-16T18:18:02.741Z","url":"/register"}
+{"ip":"::1","level":"info","message":"User registered successfully","method":"POST","timestamp":"2026-01-16T18:18:02.755Z","url":"/register","userId":1,"username":"corhana"}
+{"duration":"53ms","ip":"::1","level":"info","message":"Completed request","method":"POST","statusCode":201,"timestamp":"2026-01-16T18:18:02.762Z","url":"/register"}
+{"duration":"1ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:18:05.537Z","url":"/"}
+{"duration":"2ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:18:08.777Z","url":"/cauta?q=cor"}
+{"duration":"1ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:18:11.464Z","url":"/"}
+{"duration":"3ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:18:13.424Z","url":"/cauta?q=and"}
+{"duration":"1ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:18:16.330Z","url":"/"}
